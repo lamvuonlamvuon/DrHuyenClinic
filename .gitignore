@@ -1,0 +1,9 @@
+# Hệ điều hành / trình soạn thảo
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Cài đặt cục bộ của Claude Code
+.claude/settings.local.json
